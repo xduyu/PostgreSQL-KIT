@@ -13,10 +13,12 @@ func HelperEditUser(db *sql.DB, EditableUser_Id int, EditFields gstructures.GEdi
 	if err != nil {
 		log.Fatalf("Error %v", err)
 	}
+	
 	_, err = statement.Exec(EditFields.Username, EditableUser_Id)
 	if err != nil {
 		log.Fatalf("Error %v", err)
 	}
+	
 	response := map[string]string{"status": "success"}
 	return response
 }
