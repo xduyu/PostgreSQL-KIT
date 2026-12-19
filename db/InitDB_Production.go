@@ -15,6 +15,5 @@ func InitDB_Production() *sql.DB {
 	}
 
 	CreateTables(db)
-
 	return db
 }
